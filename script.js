@@ -6,6 +6,9 @@ let value = 0;
 
 function updateResult() {
   result.textContent = value;
+  increaseButton.disabled = value === 10;
+  decreaseButton.disabled = value === -10;
+
   result.classList.remove(
     "counter__result--positive",
     "counter__result--negative",
