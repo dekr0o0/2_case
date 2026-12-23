@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кнопки плюс и минус</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="counter" aria-label="Счётчик">
+      <output class="counter__result" id="result" aria-live="polite">0</output>
+
+      <div class="controls" aria-label="Управление">
+        <button class="control control--minus" id="decrease" type="button" aria-label="Уменьшить">
+          <span aria-hidden="true">&minus;</span>
+          Минус
+        </button>
+
+        <button class="control control--plus" id="increase" type="button" aria-label="Увеличить">
+          <span aria-hidden="true">+</span>
+          Плюс
+        </button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
