@@ -4,12 +4,31 @@ const increaseButton = document.querySelector("#increase");
 
 let value = 0;
 
+function updateResult() {
+  result.textContent = value;
+  result.classList.remove(
+    "counter__result--positive",
+    "counter__result--negative",
+    "counter__result--zero",
+  );
+
+  if (value > 0) {
+    result.classList.add("counter__result--positive");
+  } else if (value < 0) {
+    result.classList.add("counter__result--negative");
+  } else {
+    result.classList.add("counter__result--zero");
+  }
+}
+
 decreaseButton.addEventListener("click", () => {
   value -= 1;
-  result.textContent = value;
+  updateResult();
 });
 
 increaseButton.addEventListener("click", () => {
   value += 1;
-  result.textContent = value;
+  updateResult();
 });
+
+updateResult();

@@ -28,13 +28,29 @@ body {
   padding: 22px 32px;
   border: 2px solid rgb(255 255 255 / 45%);
   border-radius: 5px;
-  background: rgb(255 255 255 / 16%);
+  background: #ef4444;
   box-shadow: 0 16px 40px rgb(31 41 55 / 18%);
   text-align: center;
   font-size: 48px;
   font-weight: 800;
   line-height: 1;
   backdrop-filter: blur(8px);
+  transition: background-color 180ms ease;
+}
+
+.counter__result--positive {
+  background: #facc15;
+  color: #713f12;
+}
+
+.counter__result--negative {
+  background: #22c55e;
+  color: #ffffff;
+}
+
+.counter__result--zero {
+  background: #ef4444;
+  color: #ffffff;
 }
 
 .controls {
