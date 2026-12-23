@@ -58,6 +58,22 @@ body {
   gap: 24px;
 }
 
+.counter__message {
+  min-height: 52px;
+  min-width: 360px;
+  display: grid;
+  place-items: center;
+  padding: 12px 20px;
+  border: 2px solid rgb(255 255 255 / 45%);
+  border-radius: 5px;
+  background: rgb(255 255 255 / 16%);
+  box-shadow: 0 16px 40px rgb(31 41 55 / 18%);
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  backdrop-filter: blur(8px);
+}
+
 .control {
   width: 160px;
   min-height: 72px;
@@ -124,5 +140,10 @@ body {
 
   .control {
     width: 100%;
+  }
+
+  .counter__message {
+    min-width: 0;
+    width: calc(100vw - 32px);
   }
 }

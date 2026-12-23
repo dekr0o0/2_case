@@ -1,4 +1,5 @@
 const result = document.querySelector("#result");
+const message = document.querySelector("#message");
 const decreaseButton = document.querySelector("#decrease");
 const increaseButton = document.querySelector("#increase");
 
@@ -8,6 +9,10 @@ function updateResult() {
   result.textContent = value;
   increaseButton.disabled = value === 10;
   decreaseButton.disabled = value === -10;
+  message.textContent =
+    value === 10 || value === -10
+      ? "Вы достигли экстремального значения"
+      : "";
 
   result.classList.remove(
     "counter__result--positive",
